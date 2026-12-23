@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## 14.2.1
+
+### Changed
+- In the module settings, **Canvas Resolution** is now at the top and the **Canvas Profiler** at the bottom.
+
 ## 14.2.0
 
 ### Added
