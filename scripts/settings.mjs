@@ -2,6 +2,7 @@
 
 import { MOD_ID } from "./constants.mjs";
 import { ProfilerWindow } from "./profiler-window.mjs";
+import { RESOLUTIONS } from "./resolution.mjs";
 
 export const getSetting = key => game.settings.get(MOD_ID, key);
 
@@ -19,6 +20,17 @@ export function registerSettings(onChange) {
       onChange: onChange[key]
     });
   }
+  game.settings.register(MOD_ID, "resolution", {
+    name: "NPH.Settings.resolution.Name",
+    hint: "NPH.Settings.resolution.Hint",
+    scope: "client",
+    config: true,
+    type: String,
+    choices: Object.fromEntries(["default", ...Object.keys(RESOLUTIONS)]
+      .map(key => [key, `NPH.Settings.resolution.Choices.${key}`])),
+    default: "default",
+    requiresReload: true
+  });
   game.settings.registerMenu(MOD_ID, "profiler", {
     name: "NPH.Profiler.Title",
     label: "NPH.Profiler.Open",

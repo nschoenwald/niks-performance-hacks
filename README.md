@@ -31,7 +31,8 @@ https://github.com/nschoenwald/niks-performance-hacks/releases/latest/download/m
 
 ## Features
 
-All settings are per browser, so every player can choose what helps on their own computer. All are on by default.
+All settings are per browser, so every player can choose what helps on their own computer. All except
+Canvas Resolution are on by default.
 
 - **Faster Light Animations**: animated lights such as fog, smoke patch, flame, ghost light, fairy light, vortex, star
   light and light dome, and the darkness animations, read their noise from a prepared texture instead of computing it
@@ -43,6 +44,9 @@ All settings are per browser, so every player can choose what helps on their own
 - **Faster Walls**: draws all walls together instead of one by one. Only matters while walls are shown, so mostly for
   GMs editing scenes with many walls.
 - **Skip Empty Darkness Layer**: doesn't draw the layer for darkness sources while the scene has none. Looks the same.
+- **Canvas Resolution**: draws the map with fewer pixels (1.5×, 1.25×, 1× or 0.75×) and stretches it to the window. Helps
+  weak graphics cards and high-resolution screens. Everything on the canvas gets softer, also names and icons. Sheets,
+  chat and menus stay sharp. Changing this needs a reload.
 
 ### Canvas Profiler
 

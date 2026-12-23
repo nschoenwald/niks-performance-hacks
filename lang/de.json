@@ -21,6 +21,17 @@
       "emptyLayers": {
         "Name": "Leere Dunkelheitsebene überspringen",
         "Hint": "Zeichnet die Ebene für Dunkelheitsquellen nicht, solange es in der Szene keine gibt. Sieht genauso aus."
+      },
+      "resolution": {
+        "Name": "Canvas-Auflösung",
+        "Hint": "Zeichnet die Karte mit weniger Pixeln und streckt sie auf die Fenstergröße. Dadurch wird alles auf dem Canvas weicher, auch Namen und Symbole, die Grafikkarte wird aber deutlich entlastet. Bögen, Chat und Menüs bleiben scharf. Eine höhere Stufe, als Foundry auf deinem Bildschirm verwendet, ändert nichts.",
+        "Choices": {
+          "default": "Foundrys Standard",
+          "r150": "1,5× (etwas weicher)",
+          "r125": "1,25× (weicher)",
+          "r100": "1× (auf hochauflösenden Bildschirmen deutlich weicher)",
+          "r75": "0,75× (unscharf, für schwache Computer)"
+        }
       }
     },
     "Profiler": {

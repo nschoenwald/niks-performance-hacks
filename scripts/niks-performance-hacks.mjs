@@ -4,6 +4,7 @@ import { setLightFields } from "./light-fields.mjs";
 import { patchNoise } from "./noise-textures.mjs";
 import { profiler } from "./profiler.mjs";
 import { ProfilerWindow } from "./profiler-window.mjs";
+import { limitResolution } from "./resolution.mjs";
 import { getSetting, registerSettings } from "./settings.mjs";
 import { setTokenOverlays } from "./token-overlays.mjs";
 import { patchWalls, setWallSprites } from "./wall-sprites.mjs";
@@ -37,6 +38,11 @@ Hooks.once("init", () => {
     setWallSprites(getSetting("wallSprites"));
     patchEmptyLayers();
     setEmptyLayers(getSetting("emptyLayers"));
+  });
+
+  // Once per page load, right before Foundry creates the canvas
+  Hooks.once("canvasConfig", config => {
+    config.resolution = limitResolution(config.resolution, getSetting("resolution"));
   });
 
   // The first canvasInit is before any light creates its shaders

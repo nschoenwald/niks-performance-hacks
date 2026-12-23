@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## 14.2.0
+
+### Added
+- **Canvas Resolution**: A new setting draws the map with fewer pixels. This helps weak graphics cards and high-resolution screens, but makes the map softer. Off by default.
+
 ## 14.1.0
 
 ### Added

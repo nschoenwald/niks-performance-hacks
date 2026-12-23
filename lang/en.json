@@ -21,6 +21,17 @@
       "emptyLayers": {
         "Name": "Skip Empty Darkness Layer",
         "Hint": "Doesn't draw the layer for darkness sources while the scene has none. Looks the same."
+      },
+      "resolution": {
+        "Name": "Canvas Resolution",
+        "Hint": "Draws the map with fewer pixels and stretches it to the window. This makes everything on the canvas softer, also names and icons, but needs much less of the graphics card. Sheets, chat and menus stay sharp. A step higher than what Foundry uses on your screen changes nothing.",
+        "Choices": {
+          "default": "Foundry's default",
+          "r150": "1.5× (slightly softer)",
+          "r125": "1.25× (softer)",
+          "r100": "1× (clearly softer on high-resolution screens)",
+          "r75": "0.75× (blurry, for weak computers)"
+        }
       }
     },
     "Profiler": {

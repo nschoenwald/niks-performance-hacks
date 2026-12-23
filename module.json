@@ -5,7 +5,7 @@
   "url": "https://github.com/nschoenwald/niks-performance-hacks",
   "manifest": "https://github.com/nschoenwald/niks-performance-hacks/releases/latest/download/module.json",
   "download": "https://github.com/nschoenwald/niks-performance-hacks/releases/latest/download/module.zip",
-  "version": "14.1.0",
+  "version": "14.2.0",
   "authors": [
     {
       "name": "nikolai.sw",
