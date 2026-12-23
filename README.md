@@ -38,8 +38,11 @@ All settings are per browser, so every player can choose what helps on their own
   for every pixel. The style stays the same, but single wisps can have another shape. Changing this needs a reload.
 - **Simplify Fog, Ghost and Fairy Lights**: computes the soft movement inside these three light animations at a lower
   resolution. The light itself keeps its full resolution. Needs Faster Light Animations.
+- **Faster Token Overlays**: draws the bars, borders, target marks and effect icons of all tokens together instead of
+  one by one. Helps most in scenes with many tokens. Edges can look very slightly different at some zoom levels.
 - **Faster Walls**: draws all walls together instead of one by one. Only matters while walls are shown, so mostly for
   GMs editing scenes with many walls.
+- **Skip Empty Darkness Layer**: doesn't draw the layer for darkness sources while the scene has none. Looks the same.
 
 ### Canvas Profiler
 
@@ -64,7 +67,7 @@ Translations into other languages by native speakers are welcome as an issue or 
 
 ## Credits
 
-The ideas for the noise texture, the light fields and the wall sprites are from
+The ideas for the noise texture, the light fields, the token overlays and the wall sprites are from
 [Prime Performance](https://github.com/Codas/foundryvtt-performance-hacks) by Codas (MIT license).
 
 ---

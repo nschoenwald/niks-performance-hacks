@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 14.1.0
+
+### Added
+- **Faster Token Overlays**: Scenes with many tokens are smoother, because bars, borders, target marks and effect icons are drawn together.
+- **Skip Empty Darkness Layer**: Scenes without darkness sources need less of the graphics card.
+
 ## 14.0.0
 
 First release. Requires Foundry 14.371 or newer.

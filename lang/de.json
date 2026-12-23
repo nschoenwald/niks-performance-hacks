@@ -10,9 +10,17 @@
         "Name": "Nebel-, Geister- und Feenlicht vereinfachen",
         "Hint": "Berechnet die weichen Bewegungen in diesen drei Lichtanimationen mit geringerer Auflösung. Benötigt Schnellere Lichtanimationen."
       },
+      "tokenOverlays": {
+        "Name": "Schnellere Token-Anzeigen",
+        "Hint": "Zeichnet Leisten, Rahmen, Zielmarkierungen und Effektsymbole aller Token zusammen statt einzeln. Hilft vor allem in Szenen mit vielen Token."
+      },
       "wallSprites": {
         "Name": "Schnellere Wände",
         "Hint": "Zeichnet alle Wände zusammen statt einzeln. Wirkt nur, solange Wände angezeigt werden, also vor allem für SL beim Bearbeiten von Wänden."
+      },
+      "emptyLayers": {
+        "Name": "Leere Dunkelheitsebene überspringen",
+        "Hint": "Zeichnet die Ebene für Dunkelheitsquellen nicht, solange es in der Szene keine gibt. Sieht genauso aus."
       }
     },
     "Profiler": {

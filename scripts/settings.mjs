@@ -7,7 +7,7 @@ export const getSetting = key => game.settings.get(MOD_ID, key);
 
 /** @param {Record<string, (value: boolean) => void>} onChange   Callbacks by setting. Settings without one need a reload. */
 export function registerSettings(onChange) {
-  for (const key of ["noiseTextures", "lightFields", "wallSprites"]) {
+  for (const key of ["noiseTextures", "lightFields", "tokenOverlays", "wallSprites", "emptyLayers"]) {
     game.settings.register(MOD_ID, key, {
       name: `NPH.Settings.${key}.Name`,
       hint: `NPH.Settings.${key}.Hint`,

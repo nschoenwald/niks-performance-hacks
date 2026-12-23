@@ -10,9 +10,17 @@
         "Name": "Simplify Fog, Ghost and Fairy Lights",
         "Hint": "Computes the soft movement inside these three light animations at a lower resolution. Needs Faster Light Animations."
       },
+      "tokenOverlays": {
+        "Name": "Faster Token Overlays",
+        "Hint": "Draws the bars, borders, target marks and effect icons of all tokens together instead of one by one. Helps most in scenes with many tokens."
+      },
       "wallSprites": {
         "Name": "Faster Walls",
         "Hint": "Draws all walls together instead of one by one. Only matters while walls are shown, so mostly for GMs editing walls."
+      },
+      "emptyLayers": {
+        "Name": "Skip Empty Darkness Layer",
+        "Hint": "Doesn't draw the layer for darkness sources while the scene has none. Looks the same."
       }
     },
     "Profiler": {
