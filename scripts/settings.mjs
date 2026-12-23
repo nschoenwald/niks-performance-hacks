@@ -1,0 +1,30 @@
+// All settings are stored per browser: what helps depends on the computer.
+
+import { MOD_ID } from "./constants.mjs";
+import { ProfilerWindow } from "./profiler-window.mjs";
+
+export const getSetting = key => game.settings.get(MOD_ID, key);
+
+/** @param {Record<string, (value: boolean) => void>} onChange   Callbacks by setting. Settings without one need a reload. */
+export function registerSettings(onChange) {
+  for (const key of ["noiseTextures", "lightFields", "wallSprites"]) {
+    game.settings.register(MOD_ID, key, {
+      name: `NPH.Settings.${key}.Name`,
+      hint: `NPH.Settings.${key}.Hint`,
+      scope: "client",
+      config: true,
+      type: Boolean,
+      default: true,
+      requiresReload: !onChange[key],
+      onChange: onChange[key]
+    });
+  }
+  game.settings.registerMenu(MOD_ID, "profiler", {
+    name: "NPH.Profiler.Title",
+    label: "NPH.Profiler.Open",
+    hint: "NPH.Profiler.Hint",
+    icon: "fa-solid fa-gauge-high",
+    type: ProfilerWindow,
+    restricted: false
+  });
+}

@@ -1,0 +1,52 @@
+{
+  "NPH": {
+    "Conflict": "Nik's Performance Hacks ist inaktiv, weil Prime Performance aktiv ist. Beide ändern denselben Zeichen-Code. Schalte eines der beiden Module aus.",
+    "Settings": {
+      "noiseTextures": {
+        "Name": "Schnellere Lichtanimationen",
+        "Hint": "Animierte Lichter mit Nebel, Rauch, Flammen, Geisterlicht und ähnlichen Effekten lesen ihr Rauschen aus einer vorbereiteten Textur, statt es für jeden Pixel zu berechnen. Der Stil bleibt gleich, einzelne Schwaden können aber anders geformt sein."
+      },
+      "lightFields": {
+        "Name": "Nebel-, Geister- und Feenlicht vereinfachen",
+        "Hint": "Berechnet die weichen Bewegungen in diesen drei Lichtanimationen mit geringerer Auflösung. Benötigt Schnellere Lichtanimationen."
+      },
+      "wallSprites": {
+        "Name": "Schnellere Wände",
+        "Hint": "Zeichnet alle Wände zusammen statt einzeln. Wirkt nur, solange Wände angezeigt werden, also vor allem für SL beim Bearbeiten von Wänden."
+      }
+    },
+    "Profiler": {
+      "Title": "Canvas-Profiler",
+      "Open": "Profiler öffnen",
+      "Hint": "Zeigt, wie viele Millisekunden der Canvas und jede seiner Ebenen pro Bild brauchen. So findest du heraus, was auf diesem Computer hilft.",
+      "Explain": "Millisekunden pro Bild, Durchschnitt der letzten 60 Messungen. Das Messen bremst das Zeichnen etwas.",
+      "NoGpu": "Dieser Browser verrät nicht, wie lange die Grafikkarte braucht. Daher gibt es nur Prozessorzeiten.",
+      "NoCanvas": "Öffne zuerst eine Szene.",
+      "Layer": "Ebene",
+      "Gpu": "Grafikkarte",
+      "Cpu": "Prozessor",
+      "Copy": "Als Tabelle kopieren",
+      "Copied": "Messwerte kopiert."
+    },
+    "Layers": {
+      "canvas": "Gesamter Canvas",
+      "lightFields": "Vorbereitete Lichteffekte",
+      "primary": "Karte, Kacheln und Token",
+      "background": "Beleuchtung: Hintergrund",
+      "illumination": "Beleuchtung: Helligkeit",
+      "coloration": "Beleuchtung: Farbe",
+      "darkness": "Beleuchtung: Dunkelheit",
+      "visibility": "Sicht und Nebel des Krieges",
+      "grid": "Raster",
+      "regions": "Regionen",
+      "tiles": "Kachel-Steuerung",
+      "drawings": "Zeichnungs-Steuerung",
+      "walls": "Wände",
+      "tokens": "Token-Leisten, -Namen und -Effekte",
+      "lighting": "Licht-Steuerung",
+      "sounds": "Geräusch-Steuerung",
+      "notes": "Kartennotizen",
+      "controls": "Türen, Mauszeiger und Lineale"
+    }
+  }
+}

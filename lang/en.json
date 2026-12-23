@@ -1,0 +1,52 @@
+{
+  "NPH": {
+    "Conflict": "Nik's Performance Hacks is inactive because Prime Performance is active. Both change the same drawing code. Turn off one of the two modules.",
+    "Settings": {
+      "noiseTextures": {
+        "Name": "Faster Light Animations",
+        "Hint": "Animated lights with fog, smoke, flames, ghost light and similar effects read their noise from a prepared texture instead of computing it for every pixel. The style stays the same, but single wisps can have another shape."
+      },
+      "lightFields": {
+        "Name": "Simplify Fog, Ghost and Fairy Lights",
+        "Hint": "Computes the soft movement inside these three light animations at a lower resolution. Needs Faster Light Animations."
+      },
+      "wallSprites": {
+        "Name": "Faster Walls",
+        "Hint": "Draws all walls together instead of one by one. Only matters while walls are shown, so mostly for GMs editing walls."
+      }
+    },
+    "Profiler": {
+      "Title": "Canvas Profiler",
+      "Open": "Open Profiler",
+      "Hint": "Shows how many milliseconds the canvas and each of its layers need per frame, to find out what helps on this computer.",
+      "Explain": "Milliseconds per frame, average of the last 60 measurements. Measuring slows down drawing a little.",
+      "NoGpu": "This browser doesn't tell how long the graphics card needs, so there are only processor times.",
+      "NoCanvas": "Open a scene first.",
+      "Layer": "Layer",
+      "Gpu": "Graphics card",
+      "Cpu": "Processor",
+      "Copy": "Copy as Table",
+      "Copied": "Copied the measurements."
+    },
+    "Layers": {
+      "canvas": "Whole canvas",
+      "lightFields": "Prepared light effects",
+      "primary": "Map, tiles and tokens",
+      "background": "Lighting: background",
+      "illumination": "Lighting: brightness",
+      "coloration": "Lighting: color",
+      "darkness": "Lighting: darkness",
+      "visibility": "Vision and fog of war",
+      "grid": "Grid",
+      "regions": "Regions",
+      "tiles": "Tile controls",
+      "drawings": "Drawing controls",
+      "walls": "Walls",
+      "tokens": "Token bars, names and effects",
+      "lighting": "Light controls",
+      "sounds": "Sound controls",
+      "notes": "Map notes",
+      "controls": "Doors, cursors and rulers"
+    }
+  }
+}

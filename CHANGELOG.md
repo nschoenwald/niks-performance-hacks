@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## 14.0.0
+
+First release. Requires Foundry 14.371 or newer.
+
+### Added
+- **Faster Light Animations**: Fog, smoke, flames, ghost light and similar lights need less of the graphics card.
+- **Simplify Fog, Ghost and Fairy Lights**: Makes these three light animations cheaper still.
+- **Faster Walls**: Scenes with many walls are smoother to edit.
+- **Canvas Profiler**: Shows what the canvas and each of its layers cost on your computer.
