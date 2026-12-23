@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## 14.2.2
+
+### Changed
+- The **Canvas Profiler** is back at the top of the module settings, where Foundry puts it. **Canvas Resolution** follows right below.
+
 ## 14.2.1
 
 ### Changed

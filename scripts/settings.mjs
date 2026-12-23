@@ -39,10 +39,4 @@ export function registerSettings(onChange) {
     type: ProfilerWindow,
     restricted: false
   });
-
-  // Foundry lists menus above all settings
-  Hooks.on("renderSettingsConfig", (app, element) => {
-    const entry = element.querySelector(`[data-key="${MOD_ID}.profiler"]`)?.closest(".form-group");
-    entry?.parentElement.append(entry);
-  });
 }
