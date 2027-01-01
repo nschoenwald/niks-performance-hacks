@@ -32,11 +32,14 @@ https://github.com/nschoenwald/niks-performance-hacks/releases/latest/download/m
 ## Features
 
 All settings are per browser, so every player can choose what helps on their own computer. All except
-Canvas Resolution are on by default.
+Canvas Render Scale are on by default.
 
-- **Canvas Resolution**: draws the map with fewer pixels (1.5×, 1.25×, 1× or 0.75×) and stretches it to the window. Helps
-  weak graphics cards and high-resolution screens. Everything on the canvas gets softer, also names and icons. Sheets,
-  chat and menus stay sharp. Changing this needs a reload.
+- **Canvas Render Scale**: draws the map at 85%, 75%, 60% or 50% of Foundry's resolution and stretches it to the window.
+  Helps weak graphics cards and high-resolution screens. Everything on the canvas gets softer, also names and icons.
+  Sheets, chat and menus stay sharp. Changing this needs a reload.
+  - The percentage is per side: at 75% Foundry draws 56% of the pixels, at 50% only a quarter.
+  - 100% is what Foundry uses on your screen. Foundry's own *Pixel Ratio Resolution Scaling* setting decides that. Leave
+    it on, otherwise high-resolution screens already start with fewer pixels.
 - **Faster Light Animations**: animated lights such as fog, smoke patch, flame, ghost light, fairy light, vortex, star
   light and light dome, and the darkness animations, read their noise from a prepared texture instead of computing it
   for every pixel. The style stays the same, but single wisps can have another shape. Changing this needs a reload.
@@ -52,7 +55,7 @@ Canvas Resolution are on by default.
 
 **Configure Settings → Nik's Performance Hacks → Open Profiler** shows how many milliseconds the graphics card and the
 processor need for the whole canvas and each of its layers. **Copy as Table** copies the numbers, so you can compare two
-settings.
+settings. Above the table you see with how many pixels the canvas is drawn.
 
 - Compare the same scene at the same zoom, and wait a few seconds after a change.
 - The milliseconds say more than the FPS, which are limited by Foundry's *Max Framerate* setting and your screen.

@@ -2,21 +2,21 @@
 
 import { MOD_ID } from "./constants.mjs";
 import { ProfilerWindow } from "./profiler-window.mjs";
-import { RESOLUTIONS } from "./resolution.mjs";
+import { RENDER_SCALES } from "./resolution.mjs";
 
 export const getSetting = key => game.settings.get(MOD_ID, key);
 
 /** @param {Record<string, (value: boolean) => void>} onChange   Callbacks by setting. Settings without one need a reload. */
 export function registerSettings(onChange) {
-  game.settings.register(MOD_ID, "resolution", {
-    name: "NPH.Settings.resolution.Name",
-    hint: "NPH.Settings.resolution.Hint",
+  game.settings.register(MOD_ID, "renderScale", {
+    name: "NPH.Settings.renderScale.Name",
+    hint: "NPH.Settings.renderScale.Hint",
     scope: "client",
     config: true,
     type: String,
-    choices: Object.fromEntries(["default", ...Object.keys(RESOLUTIONS)]
-      .map(key => [key, `NPH.Settings.resolution.Choices.${key}`])),
-    default: "default",
+    choices: Object.fromEntries(Object.keys(RENDER_SCALES)
+      .map(key => [key, `NPH.Settings.renderScale.Choices.${key}`])),
+    default: "p100",
     requiresReload: true
   });
   for (const key of ["noiseTextures", "lightFields", "tokenOverlays", "wallSprites", "emptyLayers"]) {

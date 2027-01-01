@@ -1,4 +1,5 @@
 import { profiler } from "./profiler.mjs";
+import { getCanvasPixels } from "./resolution.mjs";
 
 const { ApplicationV2 } = foundry.applications.api;
 
@@ -42,6 +43,8 @@ export class ProfilerWindow extends ApplicationV2 {
     content.append(hint);
     if (!profiler.active) return content;
 
+    const pixels = document.createElement("p");
+    pixels.dataset.pixels = "";
     const table = document.createElement("table");
     const head = table.createTHead().insertRow();
     for (const key of ["Layer", "Gpu", "Cpu"]) {
@@ -55,7 +58,7 @@ export class ProfilerWindow extends ApplicationV2 {
     button.type = "button";
     button.dataset.action = "copy";
     button.textContent = game.i18n.localize("NPH.Profiler.Copy");
-    content.append(table, button);
+    content.append(pixels, table, button);
     return content;
   }
 
@@ -83,6 +86,8 @@ export class ProfilerWindow extends ApplicationV2 {
   #update() {
     const body = this.element?.querySelector("tbody");
     if (!body) return;
+    // The window can be resized
+    this.element.querySelector("[data-pixels]").textContent = game.i18n.format("NPH.Profiler.Pixels", getCanvasPixels());
     const format = value => value?.toFixed(2) ?? "–";
     body.replaceChildren(...profiler.getRows().map(({ key, gpu, cpu }) => {
       const row = document.createElement("tr");

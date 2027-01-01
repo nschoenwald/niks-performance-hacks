@@ -1,6 +1,8 @@
 // Measures how long the canvas layers take to draw. Frames alternate: one measures every layer, the next one the
 // whole canvas, because WebGL allows only one running timer query at a time.
 
+import { getCanvasPixels } from "./resolution.mjs";
+
 /** Samples kept per row, about two seconds at 60 FPS. */
 const WINDOW = 60;
 
@@ -140,7 +142,8 @@ class Profiler {
   snapshot() {
     if (!this.#active) return null;
     const format = value => value?.toFixed(3) ?? "–";
-    return ["| Layer | GPU ms | CPU ms |", "|---|---|---|",
+    const { width, height, percent } = getCanvasPixels();
+    return [`Canvas: ${width} × ${height} pixels (${percent}%)`, "", "| Layer | GPU ms | CPU ms |", "|---|---|---|",
       ...this.getRows().map(({ key, gpu, cpu }) => `| ${key} | ${format(gpu)} | ${format(cpu)} |`)].join("\n");
   }
 

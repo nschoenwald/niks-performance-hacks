@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 14.3.0
+
+### Changed
+- **Canvas Resolution** is now **Canvas Render Scale**, with percentages: 100%, 85%, 75%, 60% or 50% of the resolution Foundry uses on your screen. Before, some steps did nothing on normal screens. Your old choice is changed to the closest percentage.
+
+### Added
+- The **Canvas Profiler** shows with how many pixels the canvas is drawn.
+
 ## 14.2.2
 
 ### Changed

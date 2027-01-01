@@ -22,15 +22,15 @@
         "Name": "Skip Empty Darkness Layer",
         "Hint": "Doesn't draw the layer for darkness sources while the scene has none. Looks the same."
       },
-      "resolution": {
-        "Name": "Canvas Resolution",
-        "Hint": "Draws the map with fewer pixels and stretches it to the window. This makes everything on the canvas softer, also names and icons, but needs much less of the graphics card. Sheets, chat and menus stay sharp. A step higher than what Foundry uses on your screen changes nothing.",
+      "renderScale": {
+        "Name": "Canvas Render Scale",
+        "Hint": "Draws the map with fewer pixels and stretches it to the window. Lower is faster but softer, also for names and icons. Sheets, chat and menus stay sharp. 100% is the resolution Foundry uses on your screen. The Canvas Profiler shows the current number of pixels.",
         "Choices": {
-          "default": "Foundry's default",
-          "r150": "1.5× (slightly softer)",
-          "r125": "1.25× (softer)",
-          "r100": "1× (clearly softer on high-resolution screens)",
-          "r75": "0.75× (blurry, for weak computers)"
+          "p100": "100% (Foundry's default)",
+          "p85": "85% (slightly softer)",
+          "p75": "75% (softer)",
+          "p60": "60% (clearly softer)",
+          "p50": "50% (fastest, blurry on normal screens)"
         }
       }
     },
@@ -41,6 +41,7 @@
       "Explain": "Milliseconds per frame, average of the last 60 measurements. Measuring slows down drawing a little.",
       "NoGpu": "This browser doesn't tell how long the graphics card needs, so there are only processor times.",
       "NoCanvas": "Open a scene first.",
+      "Pixels": "Drawn at {width} × {height} pixels ({percent}%).",
       "Layer": "Layer",
       "Gpu": "Graphics card",
       "Cpu": "Processor",

@@ -22,15 +22,15 @@
         "Name": "Leere Dunkelheitsebene überspringen",
         "Hint": "Zeichnet die Ebene für Dunkelheitsquellen nicht, solange es in der Szene keine gibt. Sieht genauso aus."
       },
-      "resolution": {
-        "Name": "Canvas-Auflösung",
-        "Hint": "Zeichnet die Karte mit weniger Pixeln und streckt sie auf die Fenstergröße. Dadurch wird alles auf dem Canvas weicher, auch Namen und Symbole, die Grafikkarte wird aber deutlich entlastet. Bögen, Chat und Menüs bleiben scharf. Eine höhere Stufe, als Foundry auf deinem Bildschirm verwendet, ändert nichts.",
+      "renderScale": {
+        "Name": "Canvas-Renderauflösung",
+        "Hint": "Zeichnet die Karte mit weniger Pixeln und streckt sie auf die Fenstergröße. Niedrigere Werte sind schneller, aber weicher, auch bei Namen und Symbolen. Bögen, Chat und Menüs bleiben scharf. 100 % ist die Auflösung, die Foundry auf deinem Bildschirm verwendet. Der Canvas-Profiler zeigt die aktuelle Pixelzahl.",
         "Choices": {
-          "default": "Foundrys Standard",
-          "r150": "1,5× (etwas weicher)",
-          "r125": "1,25× (weicher)",
-          "r100": "1× (auf hochauflösenden Bildschirmen deutlich weicher)",
-          "r75": "0,75× (unscharf, für schwache Computer)"
+          "p100": "100 % (Foundrys Standard)",
+          "p85": "85 % (etwas weicher)",
+          "p75": "75 % (weicher)",
+          "p60": "60 % (deutlich weicher)",
+          "p50": "50 % (am schnellsten, auf normalen Bildschirmen unscharf)"
         }
       }
     },
@@ -41,6 +41,7 @@
       "Explain": "Millisekunden pro Bild, Durchschnitt der letzten 60 Messungen. Das Messen bremst das Zeichnen etwas.",
       "NoGpu": "Dieser Browser verrät nicht, wie lange die Grafikkarte braucht. Daher gibt es nur Prozessorzeiten.",
       "NoCanvas": "Öffne zuerst eine Szene.",
+      "Pixels": "Gezeichnet mit {width} × {height} Pixeln ({percent} %).",
       "Layer": "Ebene",
       "Gpu": "Grafikkarte",
       "Cpu": "Prozessor",
